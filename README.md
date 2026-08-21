@@ -9,4 +9,5 @@ Demonstrates text generation using Google's FLAN-T5-Large model via Hugging Face
 5.  Observations on how adding context improves output quality on technical prompts
   
 **Key Takeaway**
+
 Output quality depends heavily on how much relevant context is in the prompt — vague or under-specified prompts on niche topics yield weaker answers.
